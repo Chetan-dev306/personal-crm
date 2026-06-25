@@ -1,0 +1,29 @@
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.card-custom {
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.table-container {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.form-container {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+}
+
+.page-title {
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 30px;
+}
